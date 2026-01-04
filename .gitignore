@@ -14,19 +14,19 @@ db.sqlite3
 
 
 # Mac / Windows system files
+temp_auto_push.bat
 .DS_Store
 Thumbs.db
 
 # Environment variables
-.env
-.env.local
-.env.production
 
 
 # Media files
 .jfif
 
 # env files
-.env
-.env.local
-.env.production
+.env.production.gitignore
+temp_interactive_push.bat
+branch_structure.json
+config.bat
+node_modules
